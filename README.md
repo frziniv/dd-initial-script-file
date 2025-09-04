@@ -1,2 +1,7 @@
 # dd-initial-script-file
-This commit introduces the initial Python script 'main.py'.
+# A simple function to display a personalized greeting
+def greet(name):
+    print(f"Script updated. Hello, {name}!")
+
+# Call the function with a specific name
+greet("Developer")
